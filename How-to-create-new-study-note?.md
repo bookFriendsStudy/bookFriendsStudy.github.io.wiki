@@ -2,7 +2,7 @@
 
 스터디 노트의 디렉토리 구조는 `_posts/${book_name}/${title}`로 이루어져있습니다.  
 `post`의 제목은 `YYYY-MM-DD-${title}`으로 통일합니다.  
-다음 예시를 통해 이를 확인하실 수 있습니다.  
+[다음 예시](https://github.com/bookFriendsStudy/bookFriendsStudy.github.io/blob/main/_posts/Clean%20Architecture/2023-06-10-chapter15.markdown)를 통해 이를 확인하실 수 있습니다.  
 
 
 ## 업로드 방법
